@@ -1,5 +1,7 @@
 ### Welcome to the BubbleDocs wiki!
 
+This was a 3 man project elaborated in 2015, for the Software Engineering and Distributed Systems' classes.
+
 This spreadsheet application is based upon a SOAP WebServer.
 
 The application uses DML technology to generate its "schema".
